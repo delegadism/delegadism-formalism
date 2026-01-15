@@ -1,0 +1,33 @@
+{
+    "name": "@delegad/core",
+    "version": "0.1.0",
+    "description": "Delegadism implementation - Core delegation engine",
+    "type": "module",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "build": "tsc",
+        "test": "vitest",
+        "test:conformance": "vitest run --reporter=verbose src/**/*.conformance.test.ts",
+        "lint": "eslint src/",
+        "typecheck": "tsc --noEmit"
+    },
+    "keywords": [
+        "delegadism",
+        "delegation",
+        "formal-verification",
+        "automation"
+    ],
+    "license": "Apache-2.0",
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "typescript": "^5.3.0",
+        "vitest": "^1.0.0",
+        "eslint": "^8.0.0",
+        "@typescript-eslint/eslint-plugin": "^6.0.0",
+        "@typescript-eslint/parser": "^6.0.0"
+    },
+    "dependencies": {
+        "zod": "^3.22.0"
+    }
+}
