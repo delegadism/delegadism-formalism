@@ -1,4 +1,4 @@
-# Delegadism: Formal Specification for Delegation Systems
+# Delegadism: Formal Specification for Delegadistic Systems
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.24.0-blue)](https://leanprover.github.io/)
 [![Mathlib](https://img.shields.io/badge/Mathlib-latest-green)](https://github.com/leanprover-community/mathlib4)
@@ -26,7 +26,7 @@ Delegadism occupies a precise region: **Low user presence + permanently human-ow
 
 ## The 6 Structural Laws (All Proven)
 
-A system is Delegadistic **if and only if** it satisfies all of the following:
+A system is delegadistic **if and only if** it satisfies all of the following:
 
 | # | Law | Theorem | Status |
 |---|-----|---------|--------|
